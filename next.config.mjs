@@ -1,5 +1,11 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  async redirects() {
+    return [
+      // The design portfolio PDF lives in public/portfolio.pdf
+      { source: "/portfolio", destination: "/portfolio.pdf", permanent: false },
+    ];
+  },
   async rewrites() {
     return {
       beforeFiles: [
