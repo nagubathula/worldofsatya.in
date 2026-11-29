@@ -29,6 +29,7 @@ I’m Satya — operating at the boundary where interface craft, typography, and
 ### Generative AI Engineer and Creative Lead
 **NXTWAVE DISRUPTIVE TECHNOLOGIES** | *05/2025 - Present*
 Led AI production, scaling channels to 100K+ followers and orchestrating 2,000+ videos. Pioneered structured JSON automation for models like Veo 3 & Wan 2.2. Built internal tools slashing asset creation time by 90%.
+Created nxt-design, NxtWave's design system, with 8 variations; used across 21 websites and applications.
 Lead 3 engineers and a 20+ creative team on an AI video editor. Own the React and TypeScript interface, from prompt and
 timeline to review.
 Shipped 14 web applications with retrieval-augmented generation, large language models, and context-aware agents.
@@ -39,8 +40,8 @@ platform with 30+ dashboards for multi-language production.
 The same tooling supported 14 channels from 0 to 100K+ followers and 1,000+ videos a month.
 
 
-### Product Engineer
-**CrestLogic Systems** | *11/2024 - 03/2025*
+### Founding Engineer
+**Billjot (CrestLogic Systems)** | *11/2024 - 03/2025*
 Branding, User Interface Design, and marketing funnel development for billjot.
 Took Billjot from 0 to 1: an HTML5 PWA and Electron client on custom POS hardware, and a headless OS on Ubuntu 22.04.
 Product work generated 2M INR.
@@ -57,7 +58,7 @@ Designed and built 2 responsive web applications, the [APSPCL](https://worldofsa
 UI Designer, Hardware Security Researcher, and Fullstack Web Development.
 Built JavaScript and React interfaces for cybersecurity and embedded products, covering UI, fullstack features, and
 hardware-security research surfaces.
-Core contributor to [Chaya UI](https://worldofsatya.in/works/chaya), a Next.js and Tailwind design system. Authored custom components used in Traboda
+Open-source contributor to [Chaya UI](https://worldofsatya.in/works/chaya), a Next.js and Tailwind design system. Authored custom components used in Traboda
 Learning, Arena, and Traboda Pay.
 Designed Made the web-ui and hardware Gui for Wifi-Pineapple.
 
@@ -102,7 +103,7 @@ JTAG/SWD, I2C, SPI, and BLE. Also tutored Figma.
   * **Everything within reach, nothing in view** — a fuzzy command palette, keyboard-driven file sidebar, hover table of contents, find & replace with live highlights, and a floating toolbar that fades while you type.
   * **Trustworthy with files** — session restore, autosave, crash-safe untitled drafts, external-change detection, CRLF/LF preservation, and single-instance document handoff. Plain .md files, no lock-in.
   * **A writer's editor** — smart list continuation, auto-pairing, focus mode with typewriter scrolling, smart typography, Copy as Rich Text, and HTML export.
-* **Under the hood:** The upstream app is ~28k lines of Swift wrapped around ~14.6k lines of TypeScript; NotBad re-imagines it in ~3.5k lines of Dart. A custom `TextEditingController` styles Markdown live with per-line span caching, concealed marks stay in the text (painted invisible) so caret math never drifts from the file, and the chrome — hidden title bar, custom caption buttons, receding toolbar — is drawn by the app itself. Ships with an Inno Setup installer, "Open with NotBad" shell integration, CI builds for all three platforms, and an in-app update check against GitHub releases.
+* **Under the hood:** A custom `TextEditingController` styles Markdown live with per-line span caching, concealed marks stay in the text (painted invisible) so caret math never drifts from the file, and the chrome — hidden title bar, custom caption buttons, receding toolbar — is drawn by the app itself. Ships with an Inno Setup installer, "Open with NotBad" shell integration, CI builds for all three platforms, and an in-app update check against GitHub releases.
 
 ### OpenWeave
 **Role:** Creator | [View Repository](https://github.com/nagubathula/OpenWeave)  
@@ -116,7 +117,7 @@ JTAG/SWD, I2C, SPI, and BLE. Also tutored Figma.
   * **Design-to-code** — export selections as JSX/Tailwind, extract design tokens, lint naming, layout, and accessibility.
   * **Real-time collaboration** — peer-to-peer over WebRTC with cursors, presence, and follow mode. No server, no account.
   * **React SDK** — headless components and composables for embedding the editor into other apps or building custom editing surfaces.
-* **Under the hood:** A monorepo of focused packages — scene graph, file-format codecs, core engine, React bindings, CLI, and MCP server — built with Next.js and TypeScript. Auto layout and CSS Grid run on Yoga WASM, and the desktop app ships as a ~7 MB Tauri v2 binary for macOS, Windows, and Linux, with the same code running in the browser as a PWA.
+* **Under the hood:** A monorepo of focused packages — scene graph, file-format codecs, core engine, React bindings, CLI, and MCP server — built with Next.js and TypeScript. Auto layout and CSS Grid run on Yoga WASM, and the desktop app ships as a lightweight Tauri v2 app for macOS, Windows, and Linux, with the same code running in the browser as a PWA.
 
 ### Toothpaste
 **Role:** Creator | [View Repository](https://github.com/nagubathula/toothpaste)  
@@ -131,10 +132,10 @@ JTAG/SWD, I2C, SPI, and BLE. Also tutored Figma.
 * **Distribution:** Ships as a pre-built `.zxp` on GitHub Releases — no Node.js, no build steps, just install and go. The repo also doubles as a clean, documented template for anyone building their own Adobe CEP extension.
 
 ### CHAYA UI
-**Role:** Core Contributor | [View Repository](https://github.com/traboda/chaya)  
+**Role:** Contributor | [View Repository](https://github.com/traboda/chaya)  
 **Portfolio:** [worldofsatya.in/works/chaya](https://worldofsatya.in/works/chaya)
 * **What it is:** Chaya UI is a modern, data-first component library for React by Traboda — 40+ components and custom hooks with full TypeScript type safety, styled with Tailwind CSS on Radix primitives, with dark mode and custom theming built in. Documented with Storybook and open-sourced under GPL v3.
-* **My contribution:** As a core contributor I collaborated directly with the creators on design, development, and optimization, and authored several exclusive custom components — working across the full lifecycle from component design to the code that ships.
+* **My contribution:** As a contributor I worked with the creators on design, development, and optimization, and authored several custom components — working across the full lifecycle from component design to the code that ships.
 
 ### Engineerudu
 **Role:** FOSS Community Builder | [Visit Community](https://engineerudu.com)  
@@ -166,7 +167,7 @@ JTAG/SWD, I2C, SPI, and BLE. Also tutored Figma.
 **Hero Description:** Designing and building a cross-platform Markdown writer where the chrome disappears — a pure-Flutter port of the macOS-only Trace, covering the concealment engine, the token system, and every decision in between.
 
 * **The Problem:** Markdown editors force a choice: stare at raw syntax while you write, or split the screen with a preview pane. Both put plumbing between the writer and the words. Trace (built on MarkEdit's CodeMirror engine) solved this beautifully — syntax marks fade as you type, and what remains reads like the finished piece — but it only exists on macOS, and only by embedding a web engine. The brief I set myself: bring that product idea to Windows, macOS, and Linux as a genuinely lightweight native app, without losing the one thing that makes it special.
-* **The Bet: Pure Flutter, No Web View:** The obvious port reuses Trace's CodeMirror core inside a webview. I rejected it: desktop webviews are heavy, uneven across platforms (weakest exactly where I needed reach — Linux), and contradict the "lightweight" promise. Instead, the Markdown-aware editor is implemented natively in Dart as a custom TextEditingController — roughly 3,500 lines of Dart replacing what upstream does with ~28,000 lines of Swift plus ~14,600 lines of TypeScript. One codebase, identical behavior on all three desktops, ~1 second from cold start to typing, 10.8 MB installer.
+* **The Bet: Pure Flutter, No Web View:** The obvious port reuses Trace's CodeMirror core inside a webview. I rejected it: desktop webviews are heavy, uneven across platforms (weakest exactly where I needed reach — Linux), and contradict the "lightweight" promise. Instead, the Markdown-aware editor is implemented natively in Dart as a custom TextEditingController. One codebase, identical behavior on all three desktops, and writers are typing about a second after launch.
 * **Five Design Principles:**
   1. **Conceal, don't remove.** Syntax marks stay in the file; only the view hides them. The document on disk is always plain Markdown — the UI never owns the data.
   2. **Everything within reach, nothing in view.** Chrome appears on intent (mouse movement, a shortcut) and recedes on writing. The resting state of the app is text on paper.
@@ -188,7 +189,7 @@ JTAG/SWD, I2C, SPI, and BLE. Also tutored Figma.
   4. **External-change detection** — if the file changes on disk (sync, git, another editor), NotBad silently reloads when you have no local edits, and asks — Keep My Version / Reload From Disk — when you do.
   5. **Single instance** — double-clicking a document hands it to the running window instead of spawning a confused twin.
   Plus the invisible courtesies: CRLF/LF line endings preserved per file, and caret offsets that always survive the styling layer.
-* **Outcomes:** Cold start to typing in about a second. A 10.8 MB installer producing a ~29 MB install. Three platforms from one codebase, built and tested by CI on every push. Eight regression tests covering the sharp edges (view modes, CRLF normalization, list continuation, search, empty states). And one unmeasurable: the resting state of the app is a piece of paper with your words on it. That was the whole brief.
+* **Outcomes:** Cold start to typing in about a second. Three platforms from one codebase, built and tested by CI on every push. Eight regression tests covering the sharp edges (view modes, CRLF normalization, list continuation, search, empty states). And one unmeasurable: the resting state of the app is a piece of paper with your words on it. That was the whole brief.
 * **The Full Case Study:** This is the condensed version. The complete document — Mermaid state machines for the document lifecycle and view modes, the styling-pipeline diagram, full token tables, the UI element inventory with screenshots, and a ten-entry decision log with the alternatives each choice beat — lives in the repository: **github.com/nagubathula/NotBad/blob/main/docs/DESIGN.md**
 
 

@@ -27,9 +27,9 @@ const studies = [
       { label: "Shipped", value: "1.0 in September 2026, now on 1.1.2" }
     ],
     highlights: [
-      { value: "~1s", label: "From launch to typing" },
-      { value: "15.2 MB", label: "Windows installer" },
-      { value: "3,500", label: "Lines of Dart, against ~42,600 in the original" },
+      { value: "0", label: "Preview panes between you and your words" },
+      { value: "3", label: "View modes, one shortcut apart" },
+      { value: "2", label: "Indian languages you can type in" },
       { value: "3", label: "Desktops from one codebase" }
     ],
     content: [
@@ -51,7 +51,7 @@ const studies = [
       },
       {
         section: "Key Decision: Native, Not a Browser in a Box",
-        body: "The usual way to bring an editor like Trace to other platforms is to put a web-based editor inside a desktop shell. Most cross-platform editors are built that way, and it's why most of them need 100 MB or more and a few seconds to start. Desktop web views also behave differently on each platform, and they're weakest on Linux, exactly where reach mattered. For a tool whose whole promise is calm, that was the wrong trade.\n\nSo the editor is built natively in Flutter: about 3,500 lines of Dart doing what the original needs roughly 28,000 lines of Swift and 14,600 of TypeScript for. Each keystroke restyles only the line it touched, so long documents stay as fast as short ones.\n\nThe writer never sees any of that. What they get is about one second from launch to typing, a 15.2 MB Windows installer, and the same behavior on every desktop. Installing follows the same thinking: on Windows, NotBad installs per user without asking for admin rights, because writers install their own tools. Linux gets a tarball and a Snap package, and macOS a zipped app, all built automatically from the same code."
+        body: "The usual way to bring an editor like Trace to other platforms is to put a web-based editor inside a desktop shell. Most cross-platform editors are built that way, and it's why most of them feel heavy and take a few seconds to start. Desktop web views also behave differently on each platform, and they're weakest on Linux, exactly where reach mattered. For a tool whose whole promise is calm, that was the wrong trade.\n\nSo the editor is built natively in Flutter. Each keystroke restyles only the line it touched, so long documents stay as fast as short ones.\n\nThe writer never sees any of that. What they get is an app that opens straight to the page, a quick install, and the same behavior on every desktop. Installing follows the same thinking: on Windows, NotBad installs per user without asking for admin rights, because writers install their own tools. Linux gets a tarball and a Snap package, and macOS a zipped app, all built automatically from the same code."
       },
       {
         section: "Key Decision: Hide the Syntax, Keep the Text",
@@ -87,7 +87,7 @@ const studies = [
       },
       {
         section: "Outcomes",
-        body: "- **About 1 second** from cold start to typing.\n- **15.2 MB** Windows installer; 18 to 27 MB downloads on Linux and macOS.\n- **Three desktops, one design**: built and tested automatically on every change, with regression tests guarding the sharp edges (view modes, line endings, list continuation, search, tables, and the Telugu engine).\n- **Telugu and Hindi input** within weeks of launch, without adding a single screen.\n\nAnd the one that can't be measured: the resting state of the app is a piece of paper with your words on it. That was the whole brief."
+        body: "- **No more choosing** between raw syntax and a split-screen preview: the page reads like the finished piece while you write it.\n- **Writers on Windows and Linux** finally get the in-place Markdown experience that only existed on the Mac.\n- **Three desktops, one design**: built and tested automatically on every change, with regression tests guarding the sharp edges (view modes, line endings, list continuation, search, tables, and the Telugu engine).\n- **Telugu and Hindi input** within weeks of launch, without adding a single screen.\n\nAnd the one that can't be measured: the resting state of the app is a piece of paper with your words on it. That was the whole brief."
       },
       {
         section: "What This Project Taught Me",
@@ -126,7 +126,7 @@ const studies = [
     ],
     highlights: [
       { value: "2", label: "Months from fork to 0.13" },
-      { value: "~68,000", label: "Lines added on top of the fork" },
+      { value: "5", label: "Real device frames for prototypes" },
       { value: "6", label: "Live shader presets, plus custom SkSL" },
       { value: "3", label: "Code targets for every animation" }
     ],
@@ -169,7 +169,7 @@ const studies = [
       },
       {
         section: "Key Decision: Trading Size for a Working Clipboard",
-        body: "The fork shipped as a Tauri app, around 7 MB. Small is good, and I didn't want to give that up lightly.\n\nWhat changed my mind was the clipboard. Copying layers out of Figma puts them on the system clipboard as HTML, and on Windows Tauri's clipboard plugin could only read plain text. I wrote a Rust command to read the HTML format directly, and it worked, but it was one more piece of native code next to the Rust that ran the ngrok tunnel, and the list was only going to grow.\n\nElectron has all of that built in, so I moved. The size cost is real, and I accepted it.\n\n| | Tauri | Electron |\n|---|---|---|\n| Download size | About 7 MB | Much larger: it ships its own Chromium |\n| Reading Figma layers from the clipboard on Windows | Text only; needed a custom Rust command | Built in |\n| Running ngrok and other local tools | Custom Rust | Node's process API |\n| Changes to the editor code | — | None: the preload speaks Tauri's IPC protocol |\nTable: The trade, side by side\n\nTo keep the move from rippling through the app, the Electron preload speaks the same IPC protocol the Tauri bridge did, so the editor code didn't have to change at all to run in the new shell."
+        body: "The fork shipped as a small, light Tauri app. Small is good, and I didn't want to give that up lightly.\n\nWhat changed my mind was the clipboard. Copying layers out of Figma puts them on the system clipboard as HTML, and on Windows Tauri's clipboard plugin could only read plain text. I wrote a Rust command to read the HTML format directly, and it worked, but it was one more piece of native code next to the Rust that ran the ngrok tunnel, and the list was only going to grow.\n\nElectron has all of that built in, so I moved. The size cost is real, and I accepted it.\n\n| | Tauri | Electron |\n|---|---|---|\n| Download size | Small | Much larger: it ships its own Chromium |\n| Reading Figma layers from the clipboard on Windows | Text only; needed a custom Rust command | Built in |\n| Running ngrok and other local tools | Custom Rust | Node's process API |\n| Changes to the editor code | — | None: the preload speaks Tauri's IPC protocol |\nTable: The trade, side by side\n\nTo keep the move from rippling through the app, the Electron preload speaks the same IPC protocol the Tauri bridge did, so the editor code didn't have to change at all to run in the new shell."
       },
       {
         section: "Also on the Canvas",
@@ -177,11 +177,11 @@ const studies = [
       },
       {
         section: "What This Project Taught Me",
-        body: "**Credit the foundation, then build past it.** Starting from someone else's open-source engine let me spend my time on the parts designers feel. Being clear about where their work ends and mine begins made it easier to decide what to build, too.\n\n**Do the invisible migration first.** Moving the app to React delivered nothing a user could see. Every feature after it shipped faster because of it. The git history shows the shape: two heavy weeks of migration, then features in bursts.\n\n![Lines added per week: the React migration first, then motion, shaders, and the move to Electron](/openweave-activity.svg)\n\n**Export is a design surface.** Motion that exports as code, prototypes that round-trip to .fig, Dev Mode on the live file: the features that mattered most were about what leaves the editor, not what happens inside it."
+        body: "**Credit the foundation, then build past it.** Starting from someone else's open-source engine let me spend my time on the parts designers feel. Being clear about where their work ends and mine begins made it easier to decide what to build, too.\n\n**Do the invisible migration first.** Moving the app to React delivered nothing a user could see. Every feature after it shipped faster because of it. The order of the work shows it: two heavy weeks of migration first, then motion, sharing, shaders and the move to Electron in quick bursts.\n\n**Export is a design surface.** Motion that exports as code, prototypes that round-trip to .fig, Dev Mode on the live file: the features that mattered most were about what leaves the editor, not what happens inside it."
       },
       {
         section: "What's Still Missing",
-        body: "The honest list of what isn't done:\n\n| Gap | Why it matters | Next step |\n|---|---|---|\n| The download is no longer small | Electron costs far more disk than the 7 MB Tauri build, and the README still describes the old build | Measure the real installer size and update the docs |\n| Motion is in beta | Code exports one layer at a time, so a multi-layer sequence has to be stitched together by hand | Export a whole timeline as one component |\n| Sharing leans on public brokers | Free public MQTT servers are fine for a demo, not for a team to depend on | A self-hostable signaling option |\n| A brand-new file isn't autosaved | Autosave starts after the first save, and sharing doesn't trigger one | Save the file automatically when a share starts |\n| Shaders stay in OpenWeave | Settings survive save and reopen in the .fig, but Figma can't render them and Dev Mode has no code for them | Shader code in Dev Mode, with a static fallback for Figma |\nTable: Gaps, why they matter, and what's next"
+        body: "The honest list of what isn't done:\n\n| Gap | Why it matters | Next step |\n|---|---|---|\n| The download is no longer small | Electron costs far more disk than the Tauri build, and the README still describes the old build | Slim the Electron build and update the docs |\n| Motion is in beta | Code exports one layer at a time, so a multi-layer sequence has to be stitched together by hand | Export a whole timeline as one component |\n| Sharing leans on public brokers | Free public MQTT servers are fine for a demo, not for a team to depend on | A self-hostable signaling option |\n| A brand-new file isn't autosaved | Autosave starts after the first save, and sharing doesn't trigger one | Save the file automatically when a share starts |\n| Shaders stay in OpenWeave | Settings survive save and reopen in the .fig, but Figma can't render them and Dev Mode has no code for them | Shader code in Dev Mode, with a static fallback for Figma |\nTable: Gaps, why they matter, and what's next"
       }
     ]
   },
