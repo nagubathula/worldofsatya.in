@@ -14,11 +14,11 @@ export const EXPERIENCES = [
   },
   {
     company: "Billjot",
-    role: "Founder",
+    role: "Co-founder",
     period: "11/2024 – 03/2025",
     isCurrent: false,
     location: "Hyderabad, India",
-    type: "Founder",
+    type: "Co-founder",
     logo: "/images/crestlogic-icon.svg",
     description:
       "Took Billjot from 0 to 1 (INR 2M in revenue): an offline-first POS, KOT kitchen routing, QR table ordering, live inventory alerts, and an Electron client now running on 500+ terminals across 584 restaurants.",
