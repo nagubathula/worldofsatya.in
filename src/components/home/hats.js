@@ -8,7 +8,7 @@ export const HATS = [
     role: "jack of all trades",
     bg: "#FF5B1F",
     fg: "#FFF4EA",
-    line: "Designer, engineer, co-founder, filmmaker. Usually before lunch.",
+    line: "Designer, engineer, startup builder, filmmaker. Usually before lunch.",
     work: null,
   },
   {
@@ -40,8 +40,8 @@ export const HATS = [
   },
   {
     id: "founder",
-    label: "Co-founder",
-    role: "co-founder",
+    label: "Founding engineer",
+    role: "founding engineer",
     bg: "#FFC23C",
     fg: "#1A1408",
     line: "Billjot: zero to ₹20L, running in 584 restaurants.",
@@ -106,11 +106,11 @@ export const TRADES = [
   },
   {
     hat: "founder",
-    title: ["Startup", "co-founder"],
+    title: ["Founding", "engineer"],
     body: "Took Billjot from zero to one: an offline-first POS, kitchen routing, QR table ordering and live inventory, sold restaurant by restaurant.",
     stats: [
       { n: "584", l: "restaurants on the POS" },
-      { n: "₹20L", l: "revenue as co-founder" },
+      { n: "₹20L", l: "revenue as founding engineer" },
     ],
     works: ["billjot"],
     shots: ["/cases/billjot-ui/sales-report.jpg", "/cases/billjot-ui/qr-menu.png"],

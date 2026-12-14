@@ -30,7 +30,7 @@ const MORE_PAGES = [
   { label: "Gallery", href: "/gallery" },
 ];
 
-const MARQUEE = ["Product design", "Frontend", "AI engineering", "Co-founder", "Design systems", "Hardware", "AI films", "Motion"];
+const MARQUEE = ["Product design", "Frontend", "AI engineering", "Founding engineer", "Design systems", "Hardware", "AI films", "Motion"];
 
 // How each project sits in the work grid: a coloured mat, and for some a clip
 // that plays on hover.
