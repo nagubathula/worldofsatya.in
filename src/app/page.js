@@ -1,17 +1,8 @@
-import { Bricolage_Grotesque } from "next/font/google";
-import LandingHome from "@/components/home/LandingHome";
+import OnePageHome from "@/components/onepage/OnePageHome";
 import { allWorks } from "@/data/works";
 import { caseStudiesData } from "@/data/caseStudies";
 import { EXPERIENCES } from "@/data/experiences";
 import { galleryWorks } from "@/data/galleryWorks";
-
-// The home page's display face: variable weight, so the hero's name can thin
-// out under the pointer.
-const display = Bricolage_Grotesque({
-  subsets: ["latin"],
-  variable: "--font-display",
-  axes: ["opsz", "wdth"],
-});
 
 export const metadata = {
   alternates: { canonical: "/" },
@@ -21,23 +12,8 @@ export const metadata = {
 // on this page, so only what the page shows is sent down, not the archive.
 const PROJECTS = ["openweave", "contentflow", "billjot", "notbad", "toothpaste"];
 const WRITING = ["design-to-code", "why-i-choose-minimal-design", "from-doodles-to-design"];
-// Opened from the hero, the trades deck and the film wall, but not listed
-// under Projects.
-const EXTRAS = [
-  "tailus",
-  "chaya-ui",
-  "gen-ai-production",
-  "compatriot",
-  "klu-pas",
-  "bi0s-hardware",
-  "mustang-ai-realism",
-  "ai-virtual-host",
-  "stereo-headphones",
-  "niat-ugc",
-  "hangy",
-  "hyper-realistic-detail",
-  "engineerudu-widescreen",
-];
+// Opened from the Impact stories but not listed under Projects.
+const EXTRAS = ["tailus", "gen-ai-production"];
 const ARTIFACTS = 12;
 
 function pack(work, study) {
@@ -115,14 +91,12 @@ function artifacts() {
 
 export default function Home() {
   return (
-    <div className={display.variable}>
-    <LandingHome
+    <OnePageHome
       projects={projects()}
       writing={writing()}
       extras={bySlugs(EXTRAS)}
       experiences={EXPERIENCES}
       artifacts={artifacts()}
     />
-    </div>
   );
 }

@@ -675,12 +675,3 @@ body:has([data-ui-world]) [data-home-face] {
 
   .sw-sheet .sw-bar { bottom: 16px; }
 }
-
-/* Home page marquee: two copies of the row slide left by one copy's width. */
-@keyframes marquee {
-  from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
-}
-@media (prefers-reduced-motion: reduce) {
-  [class*="animate-[marquee"] { animation: none !important; }
-}
