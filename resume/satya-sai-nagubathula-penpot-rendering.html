@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nagubathula Satya Sai - Resume</title>
+<style>
+  /* Same styling as resume.html: SF Pro as TrueType so the PDF embeds real text fonts for ATS parsing */
+  @font-face { font-family: "SF Pro"; font-weight: 400; src: url("fonts/SFPro-Regular.ttf") format("truetype"); }
+  @font-face { font-family: "SF Pro"; font-weight: 500; src: url("fonts/SFPro-Medium.ttf") format("truetype"); }
+  @font-face { font-family: "SF Pro"; font-weight: 700; src: url("fonts/SFPro-Bold.ttf") format("truetype"); }
+
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #fff; }
+  body {
+    font-family: "SF Pro", "Segoe UI", Arial, sans-serif;
+    font-feature-settings: "liga" 0, "clig" 0;
+    color: #111; font-size: 9pt; line-height: 1.3;
+    width: 210mm; padding: 9mm 14mm 5mm;
+  }
+  a { color: #1a4fa3; text-decoration: none; }
+  h1 { font-size: 20pt; font-weight: 700; letter-spacing: -0.2pt; line-height: 1.1; }
+  .headline { font-size: 10.5pt; font-weight: 500; margin-top: 0.8mm; }
+  .contact { margin-top: 1.4mm; color: #333; }
+  h2 { font-size: 10pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.6pt;
+       margin: 2.6mm 0 1.1mm; padding-bottom: 0.7mm; border-bottom: 0.8pt solid #111; }
+  p { margin: 0; }
+  .item { margin-bottom: 1.5mm; }
+  .item-head { display: flex; justify-content: space-between; gap: 6mm; }
+  .title { font-weight: 700; }
+  .dates { white-space: nowrap; }
+  .role { margin-top: 0.8mm; }
+  ul { margin: 0.6mm 0 0 4.2mm; }
+  li { margin-bottom: 0.3mm; }
+  .skills p { margin-bottom: 0.6mm; }
+  b { font-weight: 700; }
+</style>
+</head>
+<body>
+  <h1>Nagubathula Satya Sai</h1>
+  <p class="headline">Frontend Engineer | Design Editors, Canvas Rendering (Skia, WASM) and Text Editing | AI-Native</p>
+  <p class="contact">Hyderabad, India (IST, remote) | <a href="mailto:nagubathula.satyasai@gmail.com">nagubathula.satyasai@gmail.com</a> | <a href="tel:+918499888133">+91 84998 88133</a></p>
+  <p class="contact" style="margin-top:0.4mm">Portfolio: <a href="https://worldofsatya.in">worldofsatya.in</a> | GitHub: <a href="https://github.com/nagubathula">github.com/nagubathula</a> | LinkedIn: <a href="https://www.linkedin.com/in/satyasainagubathula">linkedin.com/in/satyasainagubathula</a></p>
+
+  <h2>Summary</h2>
+  <p><b>Designing interfaces since 16</b>, I now build the tools designers work in. I maintain <b>OpenWeave</b>, an open-source design editor that renders with <b>Skia (CanvasKit WASM)</b> and lays out with <b>Yoga WASM</b>, and wrote the editing engine of <b>NotBad</b>, a native Markdown editor where a keystroke restyles one line, not the whole document. At NxtWave I lead design and engineering for an AI video editor, with LLM tools built into how I code, review, and test.</p>
+
+  <h2>Design-Tool and Rendering Projects</h2>
+  <div class="item">
+    <p><span class="title">OpenWeave</span> | TypeScript, Skia (CanvasKit WASM), Yoga WASM, React, Electron, WebRTC | <a href="https://github.com/nagubathula/OpenWeave">github.com/nagubathula/OpenWeave</a></p>
+    <ul>
+      <li>Open-source (MIT) design editor, forked from OpenPencil and extended, that <b>reads and writes Figma .fig and Pencil .pen files</b>; the canvas is drawn by <b>Skia via CanvasKit WASM</b>, and auto layout and CSS Grid run on <b>Yoga WASM</b>.</li>
+      <li>Editor core: <b>scene graph with hit testing, snapping, and undo</b>; Kiwi binary + Zstd file parsing; <b>real-time P2P collaboration</b> over WebRTC with Yjs CRDTs; ships as an Electron desktop app and a browser PWA.</li>
+      <li>Programmable: headless CLI, XPath queries over the node tree, and an <b>MCP server with 100+ tools</b> so AI agents can drive the live canvas; JSX/Tailwind export, token extraction, and <b>E2E visual-regression</b> plus unit tests.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <p><span class="title">NotBad</span> | Flutter, Dart | <a href="https://github.com/nagubathula/NotBad">github.com/nagubathula/NotBad</a></p>
+    <ul>
+      <li><b>Wrote a text-editing engine from scratch</b>: a custom controller with <b>per-line span caching</b>, so each keystroke restyles one line; concealed syntax is painted invisible but kept at true offsets, so <b>caret math, selection, undo, and find never drift</b> from the file.</li>
+      <li><b>~3.5k lines of Dart replace ~42k upstream</b>; <b>~1 s cold start</b>; one codebase on Windows, macOS, and Linux with CI and regression tests.</li>
+    </ul>
+  </div>
+
+  <h2>Experience</h2>
+
+  <div class="item">
+    <div class="item-head"><p><span class="title">NxtWave Disruptive Technologies</span>, Hyderabad</p><p class="dates">May 2025 - Present</p></div>
+    <div class="item-head role"><p><span class="title">Generative AI Engineer</span> (promoted from Gen AI Creator)</p><p class="dates">May 2026 - Present</p></div>
+    <ul>
+      <li><b>Lead design and engineering for an AI video editor</b> with 3 engineers and a 20+ person creative team; own the <b>React and TypeScript</b> interface, from prompt and timeline to review, plus the APIs and generation pipelines behind it.</li>
+      <li>Built <a href="https://worldofsatya.in/works/contentflow"><b>ContentFlow</b></a>, a Next.js PWA with <b>30+ role-based dashboards</b> and an 8-stage pipeline across 5 languages; shipped 10+ full-stack apps on LLMs, RAG, and agents.</li>
+      <li><b>Cut task completion time by 90%</b> with Python and JSON automation handling thousands of batch requests; <b>turned Figma into a CMS</b> with private plugins that publish designs as live pages.</li>
+    </ul>
+  </div>
+
+  <div class="item">
+    <div class="item-head"><p><span class="title">Founder</span>, Billjot</p><p class="dates">Nov 2024 - Mar 2025</p></div>
+    <ul>
+      <li><b>INR 2M in revenue</b>: took <a href="https://billjot.com">Billjot</a> from 0 to 1, an offline-first POS for restaurants, from a MERN PWA to Supabase and an <b>Electron client on a headless Ubuntu 22.04</b> build for custom POS hardware; now on <b>500+ terminals</b>.</li>
+    </ul>
+  </div>
+
+  <div class="item">
+    <div class="item-head"><p><span class="title">Product and Design Engineer (Consultant)</span>, Andhra Pradesh Solar Power Corporation</p><p class="dates">Jul 2024 - Oct 2024</p></div>
+    <ul>
+      <li>Shipped the public <a href="https://apspcl.ap.gov.in">APSPCL website</a>, admin dashboards, and a <b>design system</b> for the state solar power corporation.</li>
+    </ul>
+  </div>
+
+  <div class="item">
+    <div class="item-head"><p><span class="title">Product Engineer Intern</span>, Traboda CyberLabs</p><p class="dates">Aug 2023 - Jul 2024</p></div>
+    <ul>
+      <li><b>Core contributor to <a href="https://github.com/traboda/chaya">Chaya UI</a></b>, an open-source (GPL v3) React, TypeScript, and Tailwind design system with 40+ components, used in 3 Traboda products; also built <b>React and Node.js</b> UIs, including the WiFi Pineapple web UI.</li>
+    </ul>
+  </div>
+
+  <div class="item">
+    <div class="item-head"><p><span class="title">Design and Development Engineer Intern</span>, Redantio</p><p class="dates">Jan 2022 - Feb 2023</p></div>
+    <ul>
+      <li>Built the <b>LoRa detection interface (signals identified in 800 ms)</b> and hardware GUIs for CompatrIoT, an open hardware-security trainer (STM32, ESP32); terminal UIs in Python and CMake.</li>
+    </ul>
+  </div>
+
+  <h2>Skills</h2>
+  <div class="skills">
+    <p><b>Rendering and editors:</b> Skia (CanvasKit WASM), WebAssembly, HTML Canvas, Yoga layout, scene graphs, hit testing, text editing</p>
+    <p><b>Web platform:</b> JavaScript, TypeScript, HTML, CSS, browser APIs, React, Next.js, WebRTC, Yjs (CRDT), Electron, Dart, Python</p>
+    <p><b>Performance and testing:</b> Lighthouse, Core Web Vitals, Jest, React Testing Library, Playwright, visual-regression testing</p>
+    <p><b>AI-assisted development:</b> Claude Code, Cursor, MCP servers, LLMs, RAG, AI agents</p>
+    <p><b>Design:</b> Figma, design systems, design tokens, accessibility (WCAG 2.1, ARIA), UI/UX, typography</p>
+    <p><b>Environment:</b> Linux (Ubuntu), Git, GitHub Actions CI/CD, Node.js, Supabase</p>
+  </div>
+
+  <h2>Education</h2>
+  <div class="item-head"><p><span class="title">Bachelor of Engineering, Electronics and Communication Engineering</span>, Koneru Lakshmaiah University (GPA 8.6/10)</p><p class="dates">2025</p></div>
+
+  <h2>Open Source and Achievements</h2>
+  <ul>
+    <li>Google Summer of Code 2024 (qualified); founded <b>Engineerudu</b>, Andhra Pradesh's first FOSS community.</li>
+    <li>NASA Space Apps Galactic Impact Award 2023; Smart India Hackathon 2022 Finalist; Kavach 2023 Runner-up; 14 hackathon wins.</li>
+    <li><b>Languages:</b> English (professional, written and spoken); Spanish (not yet, keen to learn).</li>
+  </ul>
+</body>
+</html>

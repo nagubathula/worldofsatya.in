@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nagubathula Satya Sai - Cover Letter</title>
+<style>
+  @font-face { font-family: "SF Pro"; font-weight: 400; src: url("fonts/SFPro-Regular.ttf") format("truetype"); }
+  @font-face { font-family: "SF Pro"; font-weight: 500; src: url("fonts/SFPro-Medium.ttf") format("truetype"); }
+  @font-face { font-family: "SF Pro"; font-weight: 700; src: url("fonts/SFPro-Bold.ttf") format("truetype"); }
+
+  @page { size: A4; margin: 14mm 20mm 14mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #fff; }
+  body {
+    font-family: "SF Pro", "Segoe UI", Arial, sans-serif;
+    font-feature-settings: "liga" 0, "clig" 0;
+    color: #111; font-size: 10pt; line-height: 1.5;
+  }
+  a { color: #1a4fa3; text-decoration: none; }
+  .head { display: flex; justify-content: space-between; align-items: flex-end;
+          padding-bottom: 3mm; border-bottom: 0.8pt solid #111; }
+  h1 { font-size: 17pt; font-weight: 700; letter-spacing: -0.2pt; line-height: 1.1; }
+  .contact { color: #333; font-size: 9pt; margin-top: 1mm; }
+  .date { font-size: 9.5pt; white-space: nowrap; }
+  .subject { font-weight: 700; margin: 5mm 0 3.5mm; }
+  p { margin: 0 0 2.8mm; }
+  h3 { font-size: 10pt; font-weight: 700; margin: 4mm 0 1mm; break-after: avoid; }
+  .lead { font-weight: 700; }
+  .sign { margin-top: 5mm; }
+  .sign p { margin: 0; }
+</style>
+</head>
+<body>
+  <div class="head">
+    <div>
+      <h1>Nagubathula Satya Sai</h1>
+      <p class="contact" style="margin:1mm 0 0"><a href="mailto:nagubathula.satyasai@gmail.com">nagubathula.satyasai@gmail.com</a> | +91 84998 88133 | <a href="https://worldofsatya.in">worldofsatya.in</a> | <a href="https://github.com/nagubathula">github.com/nagubathula</a></p>
+    </div>
+    <p class="date" style="margin:0">17 November 2026</p>
+  </div>
+
+  <p class="subject">Application: Performance &amp; Rendering Engineer, Penpot (Job ID 2772587)</p>
+
+  <p>Dear Penpot / Kaleidos Selection Committee,</p>
+
+  <p class="lead">This is not a generic cover letter. Every word here comes from my heart.</p>
+
+  <p>A few years ago, I hit a wall that almost every independent designer and builder knows too well. Figma raised its pricing, and as someone starting out with limited resources, I could not keep paying for closed, subscription-gated tools. I felt locked out of my own creative workflow. That was the moment I found Penpot.</p>
+
+  <p>Penpot was a lifeline. It was not just a free tool; it gave me the design-to-code bridge I needed when I could not afford anything else. It saved my projects, shaped my career, and convinced me that high-caliber tools should empower creators, not charge them a toll. Penpot has been my dream company ever since, and the more I learned about how a design tool works underneath, the more I wanted to work on the part that makes it feel fast.</p>
+
+  <h3>1. I already work where the canvas meets WASM</h3>
+  <p>That curiosity is why I took on <b>OpenWeave</b>, an open-source design editor I forked from OpenPencil and keep extending. Its canvas is drawn by <b>Skia through CanvasKit WASM</b>, and auto layout and CSS Grid run on <b>Yoga WASM</b>. It is the same family of problems as Penpot's render engine: a scene graph on one side, a WASM rendering core on the other, and every frame depending on how cheaply data crosses that boundary. Working on it taught me to treat hit testing, redraw scope, snapping, and undo as performance problems, not just features.</p>
+
+  <h3>2. Text editing, done carefully</h3>
+  <p>The text editor is the part of this role I am most excited about. For <b>NotBad</b>, my cross-platform Markdown editor, I wrote the editing engine from scratch: a custom text controller with <b>per-line span caching</b>, so a keystroke restyles one line instead of the whole document. Syntax marks are hidden by painting, not by removing them, so caret math, selection, undo, and find never drift from the file. It starts in about a second and replaces roughly 42k lines of upstream code with 3.5k.</p>
+
+  <h3>3. Honest about where I stand</h3>
+  <p>Honesty is one of your values, so I will say it plainly: my rendering work so far sits on the TypeScript side of the WASM boundary, driving Skia rather than writing the engine itself, and I have not shipped production Rust yet. What I bring is deep frontend craft (JavaScript, browser APIs, HTML, CSS), years of building the editors designers actually use, and a habit of learning a new stack by shipping in it. I learned Dart by building NotBad, and I would approach Rust and Penpot's engine the same way.</p>
+
+  <h3>4. AI-native, and ready for Clojure</h3>
+  <p>As Generative AI Engineer at NxtWave, I lead design and engineering for an AI video editor, and tools like Claude Code, Cursor, and MCP servers are part of how I write, review, and test code every day. OpenWeave even exposes its own MCP server so agents can drive the live canvas. I would use that same workflow to get productive in Penpot's Clojure core and the data path between ClojureScript and the engine, while staying thoughtful about where AI belongs in an open-source codebase.</p>
+
+  <h3>5. Open source, and the way Kaleidos works</h3>
+  <p>From qualifying for GSoC 2024 to contributing to Chaya UI and founding <i>Engineerudu</i>, Andhra Pradesh's first FOSS community, open source is how I learned and how I want to work. I am comfortable on Linux, too: Billjot's point-of-sale terminals ran on a headless Ubuntu 22.04 build I put together. A horizontal team with shared decisions and real care for the craft is exactly where I want to be, and I stand with Kaleidos' values of free software, feminism, work-life balance, and joy in what we do.</p>
+
+  <h3>6. Schedule, timezone, and language</h3>
+  <p>I am based in Hyderabad, India (IST, CET +4:30). Your shared 10:00 to 14:00 CET hours fall at 14:30 to 18:30 my time, so I can be fully present for them every day. I know the posting asks for CET ±1, and I would welcome a conversation about whether this can work. I do not speak Spanish yet, but my written and spoken technical English is strong, and I would commit to learning Spanish through your company-paid classes.</p>
+
+  <p>Joining Penpot is not just another career step for me. It is the project that kept me creating when I had nothing, and I would love to help make it run faster for the next person in that position.</p>
+
+  <div class="sign">
+    <p><i>Warmly,</i></p>
+    <p><b>Satya Sai Nagubathula</b></p>
+    <p style="margin-top:2mm; font-size:9pt; color:#333">E-mail: <a href="mailto:nagubathula.satyasai@gmail.com">nagubathula.satyasai@gmail.com</a> | Portfolio: <a href="https://worldofsatya.in">worldofsatya.in</a> | GitHub: <a href="https://github.com/nagubathula">github.com/nagubathula</a> | <span style="white-space:nowrap">WhatsApp: +91 84998 88133</span></p>
+  </div>
+</body>
+</html>
