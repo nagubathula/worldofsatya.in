@@ -145,12 +145,14 @@ EXPERIENCE = [
 ]
 
 PROJECTS = {
+    # Fork of OpenPencil: its MCP server, JSX/Tailwind export and P2P collaboration are
+    # upstream work (checked in the repo, Dec 17 2026). Don't claim them.
     "openweave": ("OpenWeave", "/works/openweave",
-        "React, Next.js, TypeScript, Skia (CanvasKit WASM), Electron, WebRTC, MCP",
-        "Extended an open-source design editor that reads and writes Figma files: <b>migrated it from Vue to React and "
-        "Next.js</b>, moved desktop from Tauri to Electron for a working cross-platform clipboard and Node APIs, and "
-        "added an <b>MCP server with 90+ tools</b> so AI agents can edit the canvas, plus JSX/Tailwind export and "
-        "peer-to-peer collaboration."),
+        "React, Next.js, TypeScript, Skia (CanvasKit WASM), Electron",
+        "My fork of OpenPencil, an open-source design editor that reads and writes Figma files: <b>migrated the app and "
+        "SDK from Vue to React and Next.js</b>, moved desktop from Tauri to Electron for a working cross-platform "
+        "clipboard and Node APIs, and designed and built a <b>motion timeline</b>, prototypes on device frames, Dev "
+        "Mode, live shader layers and one-click sharing of a local file."),
     "notbad": ("NotBad", "/works/notbad", "Flutter, Dart",
         "Markdown writer for every desktop. Per-line span caching restyles one line per keystroke instead of the whole "
         "document: <b>about 1 s cold start</b> and <b>3.5k lines of Dart replacing ~42k</b> upstream; the command "
