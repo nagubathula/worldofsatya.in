@@ -36,6 +36,11 @@ B = {
     "nx_editor_product": ("AI video editor",
         "Own an AI video editor end to end, from the product flows to the <b>React and TypeScript</b> interface and the "
         "generation pipelines behind it; lead 3 engineers and set priorities directly with VPs and heads of department."),
+    "nx_editor_design": ("AI video editor",
+        "Lead the product design of an AI video editor that automates editing end to end: the flows from prompt to "
+        "timeline to a <b>review step</b> where editors check, correct and approve the model's output. I build the "
+        "<b>React and TypeScript</b> interface myself, lead 3 engineers and work directly with VPs and heads of "
+        "department."),
     "nx_nexus": ("Analytics",
         f"Built {link('<b>Content Nexus</b>', '/works/content-nexus')}, a <b>REST service and analytics dashboard</b> "
         "tracking team performance, model usage and pipeline reliability."),
@@ -62,6 +67,10 @@ B = {
         f"Built {link('<b>ContentFlow</b>', '/works/contentflow')} end to end, a <b>Next.js PWA</b> running a media "
         "team's production: an 8-stage pipeline across 5 languages, <b>30+ role-based dashboards</b> with access scoped "
         "by role, language and region, and YouTube analytics across <b>2,000+ videos</b>."),
+    "gc_cf_design": ("ContentFlow",
+        f"Designed {link('<b>ContentFlow</b>', '/works/contentflow')} to replace a media team's spreadsheets and chat "
+        "threads: an 8-stage pipeline from script to posted across 5 languages and <b>30+ role-based dashboards</b>, "
+        "so each role sees only what it needs; it now runs <b>2,000+ videos</b>."),
     "gc_qa": ("A QA step from real failures",
         "Late rejections for audio dips, chart-contrast bugs and missing footage kept piling up at final review, so I "
         "added a technical review stage with tagged issues before admin sign-off."),
@@ -81,6 +90,9 @@ B = {
         f"Researched, designed and built {link('<b>Billjot</b>', '/works/billjot')}, an <b>offline-first POS</b>: first "
         "a Next.js PWA served from a Raspberry Pi in each restaurant (INR 6,200 per unit), then an <b>Electron</b> "
         "client on <b>Supabase</b>; it runs on <b>500+ terminals in 584 restaurants</b>."),
+    "bj_core_design": ("0 to 1, INR 2M in revenue",
+        f"Owned the research, design, build and launch of {link('<b>Billjot</b>', '/works/billjot')}, an "
+        "offline-first restaurant POS, from the first survey to <b>500+ terminals in 584 restaurants</b>."),
     "bj_features": ("Restaurant ERP",
         "KOT routing to kitchen screens, QR table ordering, live inventory alerts, sales analytics and a multi-outlet "
         "console."),
@@ -101,8 +113,12 @@ B = {
         f"Designed and shipped the public {link('<b>APSPCL website</b>', 'https://apspcl.ap.gov.in')}, 2 responsive web "
         "apps, admin dashboards, a <b>design system</b> and a CRM for the state solar power corporation."),
 
+    "ap_design": ("Government web platform",
+        f"Designed the public {link('<b>APSPCL website</b>', 'https://apspcl.ap.gov.in')} around what vendors, citizens "
+        "and officials come to do, and shipped its <b>design system</b>, admin dashboards and CRM."),
+
     # Traboda
-    "tr_chaya": ("Chaya UI",
+    "tr_chaya":("Chaya UI",
         f"Core contributor to {link('<b>Chaya UI</b>', '/works/chaya')}, an open-source React design system (40+ "
         "components and hooks, TypeScript, Radix, Tailwind, theming, Storybook); authored components used in 3 "
         "products."),
@@ -170,6 +186,9 @@ PROJECTS = {
     "klupas": ("KLU PAS", None, "Product design, research, hardware",
         "Interviewed hostel wardens, then designed a radio-like UI and desk hardware for the campus public address "
         "system: <b>100% first-try task completion</b> and onboarding in under 5 minutes."),
+    "rwdy": ("RWDY", None, "E-commerce, Figma",
+        "Redesigned a fashion storefront as six sections, each answering one shopper question, from the brand to the "
+        "purchase."),
 }
 
 EDUCATION = ("B.E., Electronics and Communication Engineering", "Koneru Lakshmaiah University", "GPA 8.6/10", "2025")
@@ -199,7 +218,10 @@ SK = {
     "apps": ("Apps and platforms", "Flutter and Dart (Android, iOS, desktop), Electron, Tauri, offline-first PWAs, "
              "Raspberry Pi"),
     "ext": ("Extensions and plugins", "Chrome extensions, Figma plugins, Adobe CEP extensions"),
-    "product": ("Product", "User research, interviews, usability testing, feature analytics, 0 to 1 launches, working "
+    "proto": ("Prototyping in code", "React, Next.js, TypeScript, Tailwind CSS, shadcn/ui, Framer Motion, Flutter"),
+    "design_ai": ("AI in design", "AI-assisted exploration and prototyping, AI-generated design systems, LLMs, "
+                  "AI agents, generative image and video"),
+    "product": ("Product","User research, interviews, usability testing, feature analytics, 0 to 1 launches, working "
                 "with leadership, trade-off docs"),
 }
 
@@ -291,5 +313,23 @@ ROLES = {
         "skills": ["product", "frontend", "backend", "ai", "design"],
         "stats": [("168", "restaurants surveyed before building"), ("INR 2M", "revenue at Billjot"),
                   ("2,000+", "videos run through ContentFlow"), ("90%", "less task completion time")],
+    },
+    "Product_Designer": {
+        "title": "Product Designer",
+        "headline": "Product Designer | User Research, Interaction Design, Design Systems, Prototyping in Code",
+        "summary": (
+            "Product designer who has designed interfaces since 16 and takes ideas from <b>user research</b> to shipped "
+            "product. At <b>Billjot</b> I surveyed 168 restaurants, interviewed 24, changed the main flow when testing "
+            "showed it failing, and reached <b>INR 2M in revenue</b>. At NxtWave I lead the design of an <b>AI video "
+            "editor</b> and the design systems that both people and AI agents build against. I prototype in code, so "
+            "what I hand over is what ships."),
+        "bullets": {"nx": ["nx_editor_design", "nx_ds", "nx_sites"],
+                    "gc": ["gc_cf_design", "gc_qa", "gc_figma"],
+                    "bj": ["bj_core_design", "bj_research", "bj_pivot"],
+                    "ap": ["ap_design"], "tr": ["tr_chaya"], "rd": ["rd"], "fl": ["fl"]},
+        "projects": ["tailus", "klupas", "rwdy", "uilab", "openweave"],
+        "skills": ["design", "product", "proto", "design_ai"],
+        "stats": [("168", "restaurants surveyed, 24 interviewed"), ("65+", "people interviewed for Tailus"),
+                  ("100%", "first-try task completion, KLU PAS"), ("INR 2M", "revenue at Billjot")],
     },
 }
