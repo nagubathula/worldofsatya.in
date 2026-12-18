@@ -282,7 +282,7 @@ export const projectStudies = [
     content: [
       {
         section: "Overview",
-        body: "Andhra Pradesh has plenty of engineering talent, but it had no home for open source. Engineerudu is the state's first free and open-source software community: a place for local developers to learn in public, contribute to real projects, and find each other.\n\n![The home page: Building the future of Telugu engineering](/cases/eng-home.webp)\n\nCommunity building is unglamorous open source: organising people rather than code. The website is the front door to that work."
+        body: "Andhra Pradesh has plenty of engineering talent, but it had no home for open source. Engineerudu is the state's first free and open-source software community: a place for local developers to learn in public, contribute to real projects, and find each other.\n\n![The home page: Building the future of Telugu engineering](/cases/eng-home.webp)\n\nCommunity building is unglamorous open source: organising people rather than code. The website is the front door to that work. Day to day, the community meets on Discord, with channels for each engineering branch, coding help, projects, placements and internships: [join the Engineerudu Discord](https://discord.gg/e2RtyjxDH3)."
       },
       {
         section: "The Gap Between College and Real Work",
