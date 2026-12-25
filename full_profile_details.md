@@ -86,7 +86,7 @@ JTAG/SWD, I2C, SPI, and BLE. Also tutored Figma.
 
 * **GSOC 2024 Qualified:** Qualified for Google Summer of Code 2024. [Link](https://summerofcode.withgoogle.com/)
 * **NASA Space Apps Awards:** Galactic Impact Award (2023) and Local Award for Local Impact (2022). [Link](https://www.spaceappschallenge.org/)
-* **Hackathon Highlights:** Runner Up at Kavach Cyber Security Hackathon (2023). Top 5 at Nullcon Goa (2022).
+* **Hackathon Highlights:** Runner Up at Kavach Cyber Security Hackathon (2023). Runner Up at Nullcon Hardware Security Hackathon, Goa (2022).
 * **SIH 2022 Finalist:** National Finalist in Smart India Hackathon Hardware Edition.
 
 ---
