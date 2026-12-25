@@ -26,7 +26,7 @@ export default function Achievements({ limit, page = false }) {
     },
     {
       title: "Hackathon Highlights",
-      description: "Runner Up at Kavach Cyber Security Hackathon (2023). Top 5 at Nullcon Goa (2022).",
+      description: "Runner Up at Kavach Cyber Security Hackathon (2023). Runner Up at Nullcon Hardware Security Hackathon, Goa (2022).",
       icon: <Medal className="w-4 h-4 text-neutral-700" />
     },
     {
