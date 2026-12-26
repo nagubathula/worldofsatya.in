@@ -45,8 +45,8 @@ export const EXPERIENCES = [
     type: "Internship",
     logo: "/images/traboda-icon.png",
     description:
-      "UI Designer, Hardware Security Researcher, and Fullstack Web Development on Chaya UI component library.",
-    tags: ["Chaya UI", "Hardware Security", "React", "Radix UI"],
+      "UI design, hardware security research, and full-stack development: back-end code in Django, FastAPI and GraphQL, front ends in Next.js, React and TypeScript, and components for the Chaya UI library.",
+    tags: ["Chaya UI", "Hardware Security", "React", "Django", "FastAPI", "GraphQL"],
   },
   {
     company: "Redantio",

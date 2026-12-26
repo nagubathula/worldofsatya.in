@@ -58,7 +58,7 @@ const LOOKS = {
         "Designed around research in 168 restaurants",
       ],
       build: [
-        "MERN PWA + Supabase + Electron POS client (INR 2M revenue)",
+        "Next.js PWA + Supabase + Electron POS client (INR 2M revenue)",
         "Offline billing, KOT routing & QR ordering across 584 restaurants",
       ],
     },
