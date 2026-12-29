@@ -1,17 +1,7 @@
-import { Bricolage_Grotesque } from "next/font/google";
 import LandingHome from "@/components/home/LandingHome";
 import { allWorks } from "@/data/works";
 import { caseStudiesData } from "@/data/caseStudies";
 import { EXPERIENCES } from "@/data/experiences";
-import { galleryWorks } from "@/data/galleryWorks";
-
-// The home page's display face: variable weight, so the hero's name can thin
-// out under the pointer.
-const display = Bricolage_Grotesque({
-  subsets: ["latin"],
-  variable: "--font-display",
-  axes: ["opsz", "wdth"],
-});
 
 export const metadata = {
   alternates: { canonical: "/" },
@@ -21,8 +11,8 @@ export const metadata = {
 // on this page, so only what the page shows is sent down, not the archive.
 const PROJECTS = ["openweave", "contentflow", "billjot", "notbad", "toothpaste"];
 const WRITING = ["design-to-code", "why-i-choose-minimal-design", "from-doodles-to-design"];
-// Opened from the hero, the trades deck and the film wall, but not listed
-// under Projects.
+// Opened from the cards, the short work list and the films, but not shown as
+// covers.
 const EXTRAS = [
   "tailus",
   "chaya-ui",
@@ -38,7 +28,6 @@ const EXTRAS = [
   "hyper-realistic-detail",
   "engineerudu-widescreen",
 ];
-const ARTIFACTS = 12;
 
 function pack(work, study) {
   return {
@@ -97,32 +86,14 @@ function writing() {
     });
 }
 
-// A mix across the archive's categories, so the collage isn't all posters.
-function artifacts() {
-  const withArt = galleryWorks.filter((g) => g.src && g.width && g.height);
-  const byCat = new Map();
-  for (const g of withArt) {
-    if (!byCat.has(g.category)) byCat.set(g.category, []);
-    byCat.get(g.category).push(g);
-  }
-  const lists = [...byCat.values()];
-  const out = [];
-  for (let i = 0; out.length < ARTIFACTS && lists.some((l) => l[i]); i++) {
-    for (const l of lists) if (l[i] && out.length < ARTIFACTS) out.push(l[i]);
-  }
-  return out.map(({ id, title, category, src, width, height, description }) => ({ id, title, category, src, width, height, description }));
-}
-
 export default function Home() {
   return (
-    <div className={display.variable}>
     <LandingHome
       projects={projects()}
       writing={writing()}
       extras={bySlugs(EXTRAS)}
       experiences={EXPERIENCES}
-      artifacts={artifacts()}
+      total={allWorks.length}
     />
-    </div>
   );
 }

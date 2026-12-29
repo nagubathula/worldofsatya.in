@@ -29,8 +29,6 @@ const tailwindConfig = {
         pixel: ["var(--font-sans)", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
         editorial: ["var(--font-sans)", "-apple-system", "BlinkMacSystemFont", "system-ui", "sans-serif"],
         handwriting: ["var(--font-sans)", "-apple-system", "BlinkMacSystemFont", "system-ui", "sans-serif"],
-        // The home page's display face (Bricolage Grotesque, variable weight).
-        display: ["var(--font-display)", "var(--font-sans)", "system-ui", "sans-serif"],
       },
     },
   },

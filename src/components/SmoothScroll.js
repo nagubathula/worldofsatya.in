@@ -24,7 +24,7 @@ function ScrollReset() {
 
 export default function SmoothScroll({ children }) {
   return (
-    <ReactLenis root options={{ lerp: 0.072, duration: 1.45, smoothWheel: true, syncTouch: true, wheelMultiplier: 0.82, touchMultiplier: 1.05 }}>
+    <ReactLenis root options={{ lerp: 0.14, smoothWheel: true }}>
       <ScrollReset />
       {children}
     </ReactLenis>

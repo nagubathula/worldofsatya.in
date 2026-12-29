@@ -167,6 +167,18 @@ html.lenis, html.lenis-smooth {
   color: #18181b;
 }
 
+/* Home page: the cards are dealt onto the table, one after another. */
+@media (prefers-reduced-motion: no-preference) {
+  .card-deal {
+    animation: cardDeal 0.75s cubic-bezier(0.2, 0.9, 0.25, 1) backwards;
+  }
+}
+@keyframes cardDeal {
+  from {
+    transform: translate(var(--from), 70vh) rotate(-24deg);
+  }
+}
+
 /* Gallery marquee — CSS-driven so hover can pause it */
 @keyframes marqueeLeft {
   from { transform: translateX(0); }
@@ -674,13 +686,4 @@ body:has([data-ui-world]) [data-home-face] {
   .sw-sheet .sw-track > .sw-cover img { width: min(88cqw, var(--sw-h) * var(--sw-ratio)); }
 
   .sw-sheet .sw-bar { bottom: 16px; }
-}
-
-/* Home page marquee: two copies of the row slide left by one copy's width. */
-@keyframes marquee {
-  from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
-}
-@media (prefers-reduced-motion: reduce) {
-  [class*="animate-[marquee"] { animation: none !important; }
 }
