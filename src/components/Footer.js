@@ -13,6 +13,7 @@ const siteLinks = [
   { label: "About", href: "/about" },
   { label: "Works", href: "/works" },
   { label: "Gallery", href: "/gallery" },
+  { label: "Resume", href: "/resume" },
 ];
 
 export default function Footer() {
@@ -70,7 +71,7 @@ export default function Footer() {
               whileHover={{ y: -2 }}
               whileTap={{ scale: 0.94 }}
               transition={SPRING.press}
-              className="px-3 py-1.5 rounded-full text-sm sm:text-base font-medium text-ink hover:bg-black/[0.04] transition-colors select-none"
+              className="px-2 sm:px-3 py-1.5 rounded-full text-sm sm:text-base font-medium text-ink hover:bg-black/[0.04] transition-colors select-none"
             >
               {link.label}
             </MotionLink>
