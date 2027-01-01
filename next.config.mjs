@@ -10,6 +10,7 @@ const nextConfig = {
     return [
       // The design portfolio PDF lives in public/portfolio.pdf
       { source: "/portfolio", destination: "/portfolio.pdf", permanent: false },
+      { source: "/resume", destination: "/satya-sai-nagubathula-resume.pdf", permanent: false },
     ];
   },
   async rewrites() {

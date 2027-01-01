@@ -13,7 +13,7 @@ const siteLinks = [
   { label: "About", href: "/about" },
   { label: "Works", href: "/works" },
   { label: "Gallery", href: "/gallery" },
-  { label: "Resume", href: "/resume" },
+  { label: "Resume", href: "/resume", file: true },
 ];
 
 export default function Footer() {
@@ -64,19 +64,24 @@ export default function Footer() {
         <div className="w-full h-px bg-black/[0.06] my-10 sm:my-14" />
 
         <nav aria-label="Site" className="mb-6 flex flex-wrap justify-center gap-1 sm:mb-8 sm:gap-2">
-          {siteLinks.map((link) => (
-            <Magnetic key={link.label} max={6}>
-            <MotionLink
-              href={link.href}
+          {siteLinks.map(({ label, href, file }) => {
+            // /resume is a PDF, so it needs a plain link, not a page change.
+            const Anchor = file ? motion.a : MotionLink;
+            return (
+            <Magnetic key={label} max={6}>
+            <Anchor
+              href={href}
+              {...(file && { target: "_blank", rel: "noopener noreferrer" })}
               whileHover={{ y: -2 }}
               whileTap={{ scale: 0.94 }}
               transition={SPRING.press}
               className="px-2 sm:px-3 py-1.5 rounded-full text-sm sm:text-base font-medium text-ink hover:bg-black/[0.04] transition-colors select-none"
             >
-              {link.label}
-            </MotionLink>
+              {label}
+            </Anchor>
             </Magnetic>
-          ))}
+            );
+          })}
         </nav>
 
         <div className="w-full flex flex-col md:flex-row justify-between items-center text-xs sm:text-sm font-sans text-ink-muted" suppressHydrationWarning>
